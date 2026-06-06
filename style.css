@@ -397,10 +397,111 @@ body[dir="rtl"] .glass-card:hover::before {
 
 /* Footer */
 .footer {
-    padding: 3rem 0;
+    padding: 5rem 0 2rem;
+    background: rgba(5, 5, 5, 0.9);
+    border-top: 1px solid var(--glass-border);
+    position: relative;
+    z-index: 10;
+}
+
+.footer-content {
+    margin-bottom: 3rem;
+    gap: 3rem;
+}
+
+.footer-logo {
+    height: 40px;
+    margin-bottom: 1.5rem;
+    filter: drop-shadow(0 0 10px rgba(59,130,246,0.4));
+}
+
+.footer-desc {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background: var(--primary-glow);
+    border-color: var(--primary-glow);
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+    transform: translateY(-3px);
+}
+
+.footer-col h4 {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: #fff;
+    position: relative;
+    display: inline-block;
+}
+
+.footer-col h4::after {
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 50%;
+    height: 2px;
+    background: var(--gradient);
+}
+
+body[dir="rtl"] .footer-col h4::after {
+    left: auto;
+    right: 0;
+}
+
+.footer-col.links ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.footer-col.links a {
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-col.links a:hover {
+    color: var(--primary-glow);
+}
+
+.footer-col.contact-info p {
+    color: var(--text-muted);
+    margin-bottom: 0.8rem;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.footer-bottom {
     text-align: center;
+    padding-top: 2rem;
     border-top: 1px solid var(--glass-border);
     color: var(--text-muted);
+    font-size: 0.9rem;
 }
 
 /* Responsive */
