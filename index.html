@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arashtec | Empowering Digital Future</title>
+    <meta name="description" content="Arashtec - Artificial Intelligence, Software Engineering, and Digital Transformation.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="blob-bg"></div>
+    <div class="blob-bg blob-2"></div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="assets/logo.png" alt="Arashtec Logo" id="nav-logo">
+            </a>
+            <div class="nav-links">
+                <a href="#home" data-i18n="nav_about">À Propos</a>
+                <a href="#expertise" data-i18n="nav_expertise">Expertise</a>
+                <a href="#services" data-i18n="nav_services">Services</a>
+                <a href="#contact" data-i18n="nav_contact">Contact</a>
+            </div>
+            <div class="lang-switcher">
+                <button class="lang-btn active" data-lang="fr">FR</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="ar">عربي</button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <div class="container hero-container">
+            <h1 class="hero-title">
+                <span class="gradient-text" data-i18n="hero_title_1">Façonner l'Avenir</span><br>
+                <span data-i18n="hero_title_2">Avec l'Innovation</span>
+            </h1>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">
+                Nous propulsons votre entreprise vers de nouveaux sommets grâce à notre expertise en Intelligence Artificielle et Transformation Digitale.
+            </p>
+            <div class="hero-actions">
+                <a href="#services" class="btn btn-primary" data-i18n="hero_btn">Découvrir nos services</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="expertise" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="gradient-text" data-i18n="expertise_prefix">Notre</span> <span data-i18n="expertise_title">Expertise</span></h2>
+            <div class="grid grid-3">
+                <div class="card glass-card">
+                    <div class="card-icon">🧠</div>
+                    <h3 data-i18n="exp_1">Intelligence Artificielle</h3>
+                </div>
+                <div class="card glass-card">
+                    <div class="card-icon">💡</div>
+                    <h3 data-i18n="exp_2">Solutions IA</h3>
+                </div>
+                <div class="card glass-card">
+                    <div class="card-icon">💻</div>
+                    <h3 data-i18n="exp_3">Ingénierie Logicielle</h3>
+                </div>
+                <div class="card glass-card">
+                    <div class="card-icon">☁️</div>
+                    <h3 data-i18n="exp_4">Transformation Cloud</h3>
+                </div>
+                <div class="card glass-card">
+                    <div class="card-icon">📊</div>
+                    <h3 data-i18n="exp_5">Données & Architecture</h3>
+                </div>
+                <div class="card glass-card">
+                    <div class="card-icon">🛡️</div>
+                    <h3 data-i18n="exp_6">Transformation Digitale de l'Assurance</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="gradient-text" data-i18n="services_prefix">Nos</span> <span data-i18n="services_title">Services</span></h2>
+            <div class="grid grid-2">
+                <div class="card list-card glass-card">
+                    <div class="card-number">01</div>
+                    <p data-i18n="srv_1">Le développement et l'édition de logiciels</p>
+                </div>
+                <div class="card list-card glass-card">
+                    <div class="card-number">02</div>
+                    <p data-i18n="srv_2">L'intégration de solutions informatiques (ERP, Business Intelligence, Data, etc.)</p>
+                </div>
+                <div class="card list-card glass-card">
+                    <div class="card-number">03</div>
+                    <p data-i18n="srv_3">Le conseil et l'accompagnement en systèmes d'information</p>
+                </div>
+                <div class="card list-card glass-card">
+                    <div class="card-number">04</div>
+                    <p data-i18n="srv_4">L'accompagnement à la transformation digitale des entreprises, dans le secteur public et privé</p>
+                </div>
+                <div class="card list-card glass-card">
+                    <div class="card-number">05</div>
+                    <p data-i18n="srv_5">Les services digitaux (développement web et mobile, automatisation, data, etc.)</p>
+                </div>
+                <div class="card list-card glass-card">
+                    <div class="card-number">06</div>
+                    <p data-i18n="srv_6">La formation dans les domaines informatiques.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title"><span class="gradient-text" data-i18n="contact_prefix">Contactez</span> <span data-i18n="contact_title">Nous</span></h2>
+            <div class="contact-wrapper glass-card">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name" data-i18n="contact_name">Nom complet</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" data-i18n="contact_email">Email</label>
+                        <input type="email" id="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" data-i18n="contact_message">Message</label>
+                        <textarea id="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" data-i18n="contact_submit">Envoyer</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Arashtec. <span data-i18n="footer_rights">Tous droits réservés.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
