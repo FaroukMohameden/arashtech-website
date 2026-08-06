@@ -33,7 +33,7 @@ const translations = {
         footer_desc: "Nous propulsons votre entreprise vers de nouveaux sommets grâce à l'Intelligence Artificielle et la Transformation Digitale.",
         footer_links_title: "Liens Rapides",
         footer_contact_title: "Coordonnées",
-        footer_location: "Paris, France",
+        footer_location: "Zone Univ N, Tevragh Zeina, Nouakchott, Mauritanie",
         footer_rights: "Tous droits réservés."
     },
     en: {
@@ -70,7 +70,7 @@ const translations = {
         footer_desc: "We propel your business to new heights with Artificial Intelligence and Digital Transformation.",
         footer_links_title: "Quick Links",
         footer_contact_title: "Contact Info",
-        footer_location: "Paris, France",
+        footer_location: "Zone Univ N, Tevragh Zeina, Nouakchott, Mauritania",
         footer_rights: "All rights reserved."
     },
     ar: {
@@ -107,7 +107,7 @@ const translations = {
         footer_desc: "نحن ندفع أعمالك إلى آفاق جديدة بفضل الذكاء الاصطناعي والتحول الرقمي.",
         footer_links_title: "روابط سريعة",
         footer_contact_title: "معلومات الاتصال",
-        footer_location: "باريس، فرنسا",
+        footer_location: "المنطقة الجامعية N، تفرغ زينة، نواكشوط، موريتانيا",
         footer_rights: "جميع الحقوق محفوظة."
     }
 };
