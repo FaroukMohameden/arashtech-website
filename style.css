@@ -1,15 +1,15 @@
 :root {
-    --bg-color: #050505;
-    --text-main: #f8fafc;
-    --text-muted: #94a3b8;
-    --primary-glow: #3b82f6;
-    --secondary-glow: #a855f7;
-    --glass-bg: rgba(255, 255, 255, 0.03);
-    --glass-border: rgba(255, 255, 255, 0.05);
-    --glass-border-hover: rgba(255, 255, 255, 0.15);
+    --bg-color: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #475569;
+    --primary-glow: #0066ff;
+    --secondary-glow: #0ea5e9;
+    --glass-bg: rgba(255, 255, 255, 0.7);
+    --glass-border: rgba(0, 0, 0, 0.08);
+    --glass-border-hover: rgba(0, 0, 0, 0.15);
     --font-main: 'Outfit', sans-serif;
     --font-heading: 'Space Grotesk', sans-serif;
-    --gradient: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 50%, #ec4899 100%);
+    --gradient: linear-gradient(135deg, #0066ff 0%, #0ea5e9 100%);
 }
 
 * {
@@ -48,7 +48,7 @@ body[dir="rtl"] .glass-card h3 {
     width: 60vw;
     height: 60vw;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(59,130,246,0.15) 0%, rgba(0,0,0,0) 70%);
+    background: radial-gradient(circle, rgba(0,102,255,0.1) 0%, rgba(255,255,255,0) 70%);
     filter: blur(80px);
     z-index: -1;
     animation: float 20s infinite ease-in-out alternate;
@@ -56,7 +56,7 @@ body[dir="rtl"] .glass-card h3 {
 .blob-2 {
     top: 50%;
     left: 50%;
-    background: radial-gradient(circle, rgba(168,85,247,0.15) 0%, rgba(0,0,0,0) 70%);
+    background: radial-gradient(circle, rgba(14,165,233,0.1) 0%, rgba(255,255,255,0) 70%);
     animation-duration: 25s;
     animation-delay: -5s;
 }
@@ -87,7 +87,7 @@ body[dir="rtl"] .glass-card h3 {
     top: 0;
     width: 100%;
     z-index: 100;
-    background: rgba(5, 5, 5, 0.7);
+    background: rgba(255, 255, 255, 0.85);
     backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--glass-border);
     transition: all 0.3s ease;
@@ -102,7 +102,7 @@ body[dir="rtl"] .glass-card h3 {
 
 .logo img {
     height: 45px;
-    filter: drop-shadow(0 0 10px rgba(59,130,246,0.4));
+    /* Removed drop-shadow for light theme */
 }
 
 .nav-links {
@@ -113,14 +113,14 @@ body[dir="rtl"] .glass-card h3 {
 .nav-links a {
     color: var(--text-main);
     text-decoration: none;
-    font-weight: 400;
+    font-weight: 500;
     font-size: 1.1rem;
     position: relative;
     transition: color 0.3s ease;
 }
 
 .nav-links a:hover {
-    color: #fff;
+    color: var(--primary-glow);
 }
 
 .nav-links a::after {
@@ -146,7 +146,7 @@ body[dir="rtl"] .nav-links a::after {
 .lang-switcher {
     display: flex;
     gap: 0.5rem;
-    background: var(--glass-bg);
+    background: rgba(0, 0, 0, 0.03);
     padding: 0.3rem;
     border-radius: 20px;
     border: 1px solid var(--glass-border);
@@ -165,12 +165,13 @@ body[dir="rtl"] .nav-links a::after {
 }
 
 .lang-btn:hover {
-    color: #fff;
+    color: var(--text-main);
 }
 
 .lang-btn.active {
-    background: var(--glass-border-hover);
+    background: var(--gradient);
     color: #fff;
+    box-shadow: 0 4px 10px rgba(0,102,255,0.2);
 }
 
 /* Hero Section */
@@ -218,7 +219,7 @@ body[dir="rtl"] .nav-links a::after {
 .btn-primary {
     background: var(--gradient);
     color: #fff;
-    box-shadow: 0 10px 30px -10px rgba(139, 92, 246, 0.5);
+    box-shadow: 0 10px 30px -10px rgba(0, 102, 255, 0.4);
     position: relative;
     z-index: 1;
 }
@@ -227,7 +228,7 @@ body[dir="rtl"] .nav-links a::after {
     content: '';
     position: absolute;
     top: 0; right: 0; bottom: 0; left: 0;
-    background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 50%, #3b82f6 100%);
+    background: linear-gradient(135deg, #0ea5e9 0%, #0066ff 100%);
     border-radius: 30px;
     z-index: -1;
     transition: opacity 0.3s ease;
@@ -240,7 +241,8 @@ body[dir="rtl"] .nav-links a::after {
 
 .btn-primary:hover {
     transform: translateY(-3px);
-    box-shadow: 0 15px 40px -10px rgba(139, 92, 246, 0.7);
+    box-shadow: 0 15px 40px -10px rgba(0, 102, 255, 0.5);
+    color: #fff;
 }
 
 /* Sections */
@@ -265,7 +267,7 @@ body[dir="rtl"] .nav-links a::after {
 
 /* Glass Cards */
 .glass-card {
-    background: var(--glass-bg);
+    background: rgba(255, 255, 255, 0.8);
     border: 1px solid var(--glass-border);
     backdrop-filter: blur(10px);
     border-radius: 20px;
@@ -273,6 +275,7 @@ body[dir="rtl"] .nav-links a::after {
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
     position: relative;
     overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.02);
 }
 
 .glass-card::before {
@@ -280,14 +283,14 @@ body[dir="rtl"] .nav-links a::after {
     position: absolute;
     top: 0; left: -100%;
     width: 100%; height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.05), transparent);
+    background: linear-gradient(90deg, transparent, rgba(0,0,0,0.02), transparent);
     transition: left 0.5s ease;
 }
 
 body[dir="rtl"] .glass-card::before {
     left: auto;
     right: -100%;
-    background: linear-gradient(-90deg, transparent, rgba(255,255,255,0.05), transparent);
+    background: linear-gradient(-90deg, transparent, rgba(0,0,0,0.02), transparent);
     transition: right 0.5s ease;
 }
 
@@ -302,7 +305,7 @@ body[dir="rtl"] .glass-card:hover::before {
 .glass-card:hover {
     transform: translateY(-10px);
     border-color: var(--glass-border-hover);
-    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.06);
 }
 
 .glass-card .card-icon {
@@ -341,7 +344,7 @@ body[dir="rtl"] .glass-card:hover::before {
 
 .list-card p {
     font-size: 1.1rem;
-    font-weight: 400;
+    font-weight: 500;
 }
 
 /* Contact Form */
@@ -365,14 +368,14 @@ body[dir="rtl"] .glass-card:hover::before {
 .form-group label {
     font-size: 0.95rem;
     font-weight: 600;
-    color: var(--text-muted);
+    color: var(--text-main);
 }
 
 .form-group input,
 .form-group textarea {
     width: 100%;
     padding: 1rem;
-    background: rgba(255, 255, 255, 0.05);
+    background: #f8fafc;
     border: 1px solid var(--glass-border);
     border-radius: 10px;
     color: var(--text-main);
@@ -385,8 +388,8 @@ body[dir="rtl"] .glass-card:hover::before {
 .form-group input:focus,
 .form-group textarea:focus {
     border-color: var(--primary-glow);
-    background: rgba(255, 255, 255, 0.1);
-    box-shadow: 0 0 15px rgba(59, 130, 246, 0.3);
+    background: #ffffff;
+    box-shadow: 0 0 15px rgba(0, 102, 255, 0.1);
 }
 
 .contact-form .btn {
@@ -398,7 +401,7 @@ body[dir="rtl"] .glass-card:hover::before {
 /* Footer */
 .footer {
     padding: 5rem 0 2rem;
-    background: rgba(5, 5, 5, 0.9);
+    background: #f8fafc;
     border-top: 1px solid var(--glass-border);
     position: relative;
     z-index: 10;
@@ -412,7 +415,7 @@ body[dir="rtl"] .glass-card:hover::before {
 .footer-logo {
     height: 40px;
     margin-bottom: 1.5rem;
-    filter: drop-shadow(0 0 10px rgba(59,130,246,0.4));
+    /* Removed drop-shadow for light theme */
 }
 
 .footer-desc {
@@ -433,7 +436,7 @@ body[dir="rtl"] .glass-card:hover::before {
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background: var(--glass-bg);
+    background: #ffffff;
     border: 1px solid var(--glass-border);
     color: var(--text-main);
     text-decoration: none;
@@ -442,9 +445,10 @@ body[dir="rtl"] .glass-card:hover::before {
 }
 
 .social-links a:hover {
-    background: var(--primary-glow);
-    border-color: var(--primary-glow);
-    box-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+    background: var(--gradient);
+    border-color: transparent;
+    color: #ffffff;
+    box-shadow: 0 5px 15px rgba(0, 102, 255, 0.3);
     transform: translateY(-3px);
 }
 
@@ -452,7 +456,7 @@ body[dir="rtl"] .glass-card:hover::before {
     font-family: var(--font-heading);
     font-size: 1.2rem;
     margin-bottom: 1.5rem;
-    color: #fff;
+    color: var(--text-main);
     position: relative;
     display: inline-block;
 }
